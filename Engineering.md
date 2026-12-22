@@ -1,6 +1,6 @@
 # Engineering guide
 
-[Project](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/README.md) · [Runtime reference](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/README.md) · [Test runner](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/run.py) · [Issue reproductions](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/probes.lua)
+[Project](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/README.md) · [Runtime reference](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/README.md) · [Test runner](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/run.py) · [Issue reproductions](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/probes.lua)
 
 **TalonQuill 3.0.1** targets WoW Forever 1.60.1, interface `16001`, game type `camelot`. The installable folder is `Talonquill/`. Keep its exact spelling in the manifest, keybinding category and per-character variable `TalonquillDB`. Auctionator is optional.
 
@@ -43,20 +43,20 @@ The runner uses Python assertions. Remove optimization flags and unset `PYTHONOP
 
 The 3.0.1 baseline passed **135 of 135 existing scenarios** on Windows with Python 3.12.10 and Lupa 2.8. Four additional issue reproductions below fail separately on this version. Live WoW validation remains open.
 
-[GitHub Actions](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/.github/workflows/checks.yml) checks the inventory, local links and a new installable archive, then runs the baseline suite on Linux. It excludes the four failing probes. An Actions pass does not indicate that these issues are resolved. See the [issue register](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) and [release checks](https://github.com/LML-Studio/TalonQuill/wiki/Release).
+[GitHub Actions](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/.github/workflows/checks.yml) checks the inventory, local links and a new installable archive, then runs the baseline suite on Linux. It excludes the four [failing probes](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues). An Actions pass does not indicate that these issues are resolved. See the [issue register](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) and [release checks](https://github.com/LML-Studio/TalonQuill/wiki/Release).
 
 | Behavior under test | Cases | Test source |
 | --- | ---: | --- |
-| Spawn identity, marker feedback, bindings and badges | 19 | [scenarios.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/scenarios.lua) |
-| Presets, validation and saved data | 8 | [presets_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/presets_v2.lua) |
-| Secure button decisions and target handling | 14 | [actions_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/actions_v2.lua) |
-| UI interaction, combat transitions and editing | 32 | [ui_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/ui_v2.lua) |
-| Focus, alarm timing, mute and fallback | 13 | [audio_v3.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/audio_v3.lua) |
-| Session boundaries, quotes and time bins | 20 | [economy_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/economy_cases.lua) |
-| Report totals, filters, comparison and controls | 10 | [report_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/report_cases.lua) |
-| Personal receipts, duplicate stacks and area loot | 19 | [loot_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/loot_cases.lua) |
+| Spawn identity, marker feedback, bindings and badges | 19 | [scenarios.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/scenarios.lua) |
+| Presets, validation and saved data | 8 | [presets_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/presets_v2.lua) |
+| Secure button decisions and target handling | 14 | [actions_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/actions_v2.lua) |
+| UI interaction, combat transitions and editing | 32 | [ui_v2.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/ui_v2.lua) |
+| Focus, alarm timing, mute and fallback | 13 | [audio_v3.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/audio_v3.lua) |
+| Session boundaries, quotes and time bins | 20 | [economy_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/economy_cases.lua) |
+| Report totals, filters, comparison and controls | 10 | [report_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/report_cases.lua) |
+| Personal receipts, duplicate stacks and area loot | 19 | [loot_cases.lua](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/loot_cases.lua) |
 
-The [fixture](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/tests/fixture.lua) creates a fresh Lua state per scenario. It models time in 250 ms ticks and dispatches configured button actions between `PreClick` and `PostClick`. Many layout methods are stubs. A passing test checks a code path under those assumptions. It cannot certify native input, marker permissions, private values, final font metrics, audio output or frame rate.
+The [fixture](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/fixture.lua) creates a fresh Lua state per scenario. It models time in 250 ms ticks and dispatches configured button actions between `PreClick` and `PostClick`. Many layout methods are stubs. A passing test checks a code path under those assumptions. It cannot certify native input, marker permissions, private values, final font metrics, audio output or frame rate.
 
 ## Reproduce the four known behaviors
 
@@ -86,20 +86,20 @@ flowchart TD
     Q["Vendor prices · optional Auctionator"] -->|Current quotes| F
 ```
 
-The [manifest](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Talonquill.toc) loads ten Lua files in order. They share the addon's private namespace through `local _, ns = ...`. The [binding declarations](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Bindings.xml) name five slot buttons and three global actions. Changes to frame names need corresponding XML and binding-label updates.
+The [manifest](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Talonquill.toc) loads ten Lua files in order. They share the addon's private namespace through `local _, ns = ...`. The [binding declarations](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Bindings.xml) name five slot buttons and three global actions. Changes to frame names need corresponding XML and binding-label updates.
 
 | Owner | Entry point and responsibility |
 | --- | --- |
-| [Presets](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Presets.lua) | `ADDON_LOADED` initializes the per-character database. `SavePreset` validates five slots and rejects duplicate folded names. Activating a preset increments its revision and rebuilds the lookup. |
-| [Tracker](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Tracker.lua) | `Refresh` combines visible candidates by GUID, rejects dead and non-attackable units, assigns local numbers, reconciles pending marks and schedules a 0.5 s poll while rows or a pending mark remain. |
-| [Actions](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Actions.lua) | `SlotAction` and the click handler share a decision. A player press arms one search, cycle or mark. The post-click handler restores the slot's static exact search outside combat. |
-| [Economy](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Economy.lua) | `RecordLoot` updates current and lifetime totals. `LootReport` applies a scope, optional source filter and current unit prices. |
-| [Loot](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Loot.lua) | `LOOT_READY` and `LOOT_OPENED` capture slot sources. Localized personal loot and money messages provide receipt evidence. |
-| [Style](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Style.lua) | Owns palette, fonts, seal atlas coordinates and shared controls. The font helper selects native fallback fonts for several locales. |
-| [Badges](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Badges.lua) | `UpdateBadges` checks accessibility before anchoring an addon-owned badge. Removing or reusing a plate invalidates stale associations. |
-| [Journal](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Journal.lua) | Preset library, editor, alerts and delayed sound test. Combat suspends an open editor without clearing the draft. |
-| [Report](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Report.lua) | Projects the ledger into metrics, chart, source bars and sortable rows. Visible updates check for changes at 0.25 s intervals. |
-| [Panel](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Panel.lua) | Builds the main display, routes `/talonquill`, persists placement and coordinates combat transitions. |
+| [Presets](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Presets.lua) | `ADDON_LOADED` initializes the per-character database. `SavePreset` validates five slots and rejects duplicate folded names. Activating a preset increments its revision and rebuilds the lookup. |
+| [Tracker](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Tracker.lua) | `Refresh` combines visible candidates by GUID, rejects dead and non-attackable units, assigns local numbers, reconciles pending marks and schedules a 0.5 s poll while rows or a pending mark remain. |
+| [Actions](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Actions.lua) | `SlotAction` and the click handler share a decision. A player press arms one search, cycle or mark. The post-click handler restores the slot's static exact search outside combat. |
+| [Economy](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Economy.lua) | `RecordLoot` updates current and lifetime totals. `LootReport` applies a scope, optional source filter and current unit prices. |
+| [Loot](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Loot.lua) | `LOOT_READY` and `LOOT_OPENED` capture slot sources. Localized personal loot and money messages provide receipt evidence. |
+| [Style](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Style.lua) | Owns palette, fonts, seal atlas coordinates and shared controls. The font helper selects native fallback fonts for several locales. |
+| [Badges](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Badges.lua) | `UpdateBadges` checks accessibility before anchoring an addon-owned badge. Removing or reusing a plate invalidates stale associations. |
+| [Journal](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Journal.lua) | Preset library, editor, alerts and delayed sound test. Combat suspends an open editor without clearing the draft. |
+| [Report](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Report.lua) | Projects the ledger into metrics, chart, source bars and sortable rows. Visible updates check for changes at 0.25 s intervals. |
+| [Panel](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Panel.lua) | Builds the main display, routes `/talonquill`, persists placement and coordinates combat transitions. |
 
 ### Contracts to protect
 

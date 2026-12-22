@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Loot report
 
-[![Simulated ledger with sample prices](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/guide-5.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/03-Report-Simulation.png)
+[![Simulated ledger with sample prices](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/guide-5.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/03-Report-Simulation.png)
 
 Shift-click the four diamonds or use `/talonquill report`. Click an enemy bar to filter the chart and ledger. Click **All** to clear the filter. Select a column header to sort, then select it again to reverse the order.
 
@@ -19,7 +19,7 @@ TalonQuill matches personal loot messages to observed sources. Unconfirmed, ambi
 
 ## Compare prices without a scan
 
-[![Simulated ledger without Auctionator](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/guide-6.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/06-Vendor-Simulation.png)
+[![Simulated ledger without Auctionator](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/guide-6.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/06-Vendor-Simulation.png)
 
 The two examples use the same sample haul. With no market data the estimate drops from **16.96g** to **3.18g** while **2.12g** in coins stays fixed. A missing price is different from a zero-value item. Known bound items skip auction estimates.
 

@@ -1,4 +1,4 @@
-[![TalonQuill field guide](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/TalonQuill.png)](https://github.com/LML-Studio/TalonQuill/wiki/Home)
+[![TalonQuill field guide](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/TalonQuill.png)](https://github.com/LML-Studio/TalonQuill/wiki/Home)
 
 ### Start here
 

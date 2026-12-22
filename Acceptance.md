@@ -1,4 +1,4 @@
-[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/README.md) / Release checks · [Product brief](https://github.com/LML-Studio/TalonQuill/wiki/Product) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
+[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/README.md) / Release checks · [Product brief](https://github.com/LML-Studio/TalonQuill/wiki/Product) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
 
 # What would prove this build works?
 
@@ -12,7 +12,7 @@
 
 ## Set up a reproducible run
 
-Use a test character and back up existing character data before changing editions. Install only the [Talonquill folder](https://github.com/LML-Studio/TalonQuill/tree/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill), with [the manifest](https://github.com/LML-Studio/TalonQuill/blob/fd0d09a652c7f4d61916b9e586e114668903d502/Talonquill/Talonquill.toc) one level inside it. Start without Auctionator, then repeat the price checks with a known local quote. Use the client’s own enemy names. Record the exact build and addon revision for **each** run.
+Use a test character and back up existing character data before changing editions. Install only the [Talonquill folder](https://github.com/LML-Studio/TalonQuill/tree/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill), with [the manifest](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Talonquill.toc) one level inside it. Start without Auctionator, then repeat the price checks with a known local quote. Use the client’s own enemy names. Record the exact build and addon revision for **each** run.
 
 For a short solo check, start with **W1 → W2 → L1 → L4**. This covers setup, targeting, a personal receipt and persistence. A solo pass leaves the raid, mixed-loot, sound and presentation cases open.
 
@@ -56,6 +56,10 @@ Issue link / retest revision and result
 ~~~
 
 [Report a problem](https://github.com/LML-Studio/TalonQuill/issues/new/choose) · [Troubleshooting](https://github.com/LML-Studio/TalonQuill/wiki/Troubleshooting)
+
+## Artifact check
+
+The staged 3.0.1 ZIP was downloaded from GitHub into a clean directory. CRC, exact filenames, the 32 file contents and the [recorded SHA-256](https://github.com/LML-Studio/TalonQuill/wiki/Release) matched. All 135 baseline checks passed on that extraction. This verifies the package. Public release availability and native play are separate checks.
 
 ## Before leaving preview
 

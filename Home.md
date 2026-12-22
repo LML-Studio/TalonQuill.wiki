@@ -1,14 +1,21 @@
-# TalonQuill field guide
+![TalonQuill. Find your target. Know your haul.](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/TalonQuill.png)
 
-**World of Warcraft Forever · 3.0.1 preview**
+## TalonQuill field guide
 
-Watch up to five enemy names, distinguish living targets by number and follow the loot received from each one.
+**New here?** [Install and start your first hunt](https://github.com/LML-Studio/TalonQuill/wiki/Getting-started). On WoW Forever 1.60.1, type an enemy name or select a living enemy to copy. Auctionator is optional.
 
-## First hunt
+| I want to… | Start here |
+| --- | --- |
+| Watch five different enemies on the same route | [Create a preset](https://github.com/LML-Studio/TalonQuill/wiki/Presets) |
+| Tell two creatures with identical names apart | [Hunting and shared markers](https://github.com/LML-Studio/TalonQuill/wiki/Hunting) |
+| Keep just the owl and the seals on screen | [Views and placement](https://github.com/LML-Studio/TalonQuill/wiki/Views) |
+| Hear a new arrival while away | [Alerts and focus](https://github.com/LML-Studio/TalonQuill/wiki/Alerts) |
+| Compare two hunts without counting an item twice | [Loot report](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report) |
+| Look up a binding or slash command | [Command reference](https://github.com/LML-Studio/TalonQuill/wiki/Commands) |
+| Resolve a missing item, target or price | [Troubleshooting](https://github.com/LML-Studio/TalonQuill/wiki/Troubleshooting) |
 
-1. Enable enemy nameplates and type `/talonquill edit`.
-2. Enter exact enemy names in your client language or click **Target** to copy a living hostile creature. Save the preset.
-3. Assign a **Hunt slot** under **Options → Keybindings → Talonquill**. Each keypress performs one step. Follow the action shown on its seal.
-4. Open `/talonquill report` after looting. Coins are confirmed receipts. The estimate also values items using vendor prices and optional Auctionator quotes.
+[![Offline simulation of the loot report](https://raw.githubusercontent.com/LML-Studio/TalonQuill/fd0d09a652c7f4d61916b9e586e114668903d502/docs/images/guide-5.png)](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report)
 
-**Preview caution** · Close and reopen the editor after a target error during preset deletion. [Known issues](https://github.com/LML-Studio/TalonQuill/issues) · [Project home](https://github.com/LML-Studio/TalonQuill)
+The diagrams show simulated UI, sample data and illustrative keybindings. Check [known issues](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) before testing. Live Forever validation remains pending.
+
+[Product brief](https://github.com/LML-Studio/TalonQuill/wiki/Product) · [Engineering](https://github.com/LML-Studio/TalonQuill/wiki/Engineering) · [In-game checks](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) · [Credits](https://github.com/LML-Studio/TalonQuill/wiki/Credits)

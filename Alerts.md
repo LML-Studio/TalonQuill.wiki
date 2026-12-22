@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Alerts
 
-[![Simulated sound controls in Auto mode](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/05-Alerts-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/05-Alerts-Simulation.png)
+[![Simulated sound controls in Auto mode](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/05-Alerts-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/05-Alerts-Simulation.png)
 
 The first personal badge or confirmed raid marker on a spawn can trigger an alert. If a badge already announced that creature, a later shared marker stays quiet. A group arriving together can share one alert.
 

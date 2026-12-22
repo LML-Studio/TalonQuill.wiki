@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Hunting
 
-[![Simulated watch with numbered enemies](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/01-Watch-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/79637101b72cbf1544260cd138c6ca74bad6af95/docs/images/01-Watch-Simulation.png)
+[![Simulated watch with numbered enemies](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/01-Watch-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/01-Watch-Simulation.png)
 
 A seal represents one name. A number identifies one observed creature. Match the number on the watch to the badge on an accessible nameplate.
 

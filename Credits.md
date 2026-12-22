@@ -2,7 +2,7 @@
 
 The owl, seals and large decorative artwork were generated for this project using ImageGen. The control shapes were built from geometry and the two sound cues were synthesized locally. The gallery uses an offline simulation with sample names, prices and placeholder item icons.
 
-Marcellus is distributed under the [SIL Open Font License 1.1 for Marcellus](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Media/marcellus-OFL.txt). Outfit Medium and Bold use the [SIL Open Font License 1.1 for Outfit](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/Talonquill/Media/outfit-OFL.txt). Preserve both notices. These licenses apply to the bundled fonts. No general license for the other project files has been specified.
+Marcellus is distributed under the [SIL Open Font License 1.1 for Marcellus](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill/Media/marcellus-OFL.txt). Outfit Medium and Bold use the [SIL Open Font License 1.1 for Outfit](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill/Media/outfit-OFL.txt). Preserve both notices. These licenses apply to the bundled fonts. No general license for the other project files has been specified.
 
 Auctionator is an optional external addon and is distributed separately. No Auctionator data is included.
 

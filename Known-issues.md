@@ -1,6 +1,6 @@
 # Known issues in 3.0.1
 
-[Project](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/README.md) · [Reproduction setup](https://github.com/LML-Studio/TalonQuill/wiki/Engineering) · [Live acceptance](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance)
+[Project](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/README.md) · [Reproduction setup](https://github.com/LML-Studio/TalonQuill/wiki/Engineering) · [Live acceptance](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance)
 
 These four results come from isolated Lua 5.1 simulations. Each has an open issue with a control or expected behavior. Native impact still needs a player check.
 
@@ -11,7 +11,7 @@ These four results come from isolated Lua 5.1 simulations. Each has an open issu
 | [Chart](https://github.com/LML-Studio/TalonQuill/issues/3) | At 60 seconds the chart can allocate half its width to a zero-duration interval. | Read the elapsed timer and totals directly. |
 | [Source icon](https://github.com/LML-Studio/TalonQuill/issues/4) | Capitalization differences can produce a neutral icon even when the coins are correct. | Copy the exact enemy name using Target. |
 
-**Triage order.** Protect saved lists first. Then verify away alerts, timing accuracy and seal matching. After each fix, move the corresponding [probe](https://github.com/LML-Studio/TalonQuill/blob/79637101b72cbf1544260cd138c6ca74bad6af95/tests/probes.lua) into the baseline suite, repeat the control and record a Forever result. [Open issues](https://github.com/LML-Studio/TalonQuill/issues) carry the current status.
+**Triage order.** Protect saved lists first. Then verify away alerts, timing accuracy and seal matching. After each fix, move the corresponding [probe](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/tests/probes.lua) into the baseline suite, repeat the control and record a Forever result. [Open issues](https://github.com/LML-Studio/TalonQuill/issues) carry the current status.
 
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)

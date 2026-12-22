@@ -1,4 +1,4 @@
-[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/README.md) / Product brief · [Release checks](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
+[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/README.md) / Product brief · [Release checks](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
 
 # Which hunt is worth repeating?
 
@@ -18,7 +18,7 @@ A player farming a dim cave has two problems. Several creatures share a name, an
 
 Keep a cave preset and a riverbank preset. Put the highest-priority enemy first in each. Switching presets changes what the first key searches for. Loot already recorded stays with the preset name used at collection. To compare two routes fairly, give each its own login session of similar length and check **History**. A UI reload continues the same session.
 
-[![Loot report showing a timeline, enemy value bars and a sortable ledger. Offline simulation.](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/03-Report-Simulation.png)](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report)
+[![Loot report showing a timeline, enemy value bars and a sortable ledger. Offline simulation.](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/03-Report-Simulation.png)](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report)
 
 *Offline illustration with sample data. The separate worked example below uses round numbers for easy verification.*
 
@@ -51,4 +51,4 @@ The clock includes idle time. Filtering a single enemy keeps the full 30-minute 
 
 The [acceptance matrix](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) turns each claim into an observable check. The most consequential failures would be marking the wrong creature, crediting another player's drop or losing earlier records. Resolve those before treating a build as verified in game. An attractive preview alone cannot establish any of these outcomes.
 
-[Set up a first watch](https://github.com/LML-Studio/TalonQuill/wiki/Getting-started) · [Understand hunt controls](https://github.com/LML-Studio/TalonQuill/wiki/Hunting) · [Read the ledger](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report) · [Check the manifest](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill/Talonquill.toc)
+[Set up a first watch](https://github.com/LML-Studio/TalonQuill/wiki/Getting-started) · [Understand hunt controls](https://github.com/LML-Studio/TalonQuill/wiki/Hunting) · [Read the ledger](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report) · [Check the manifest](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/Talonquill/Talonquill.toc)

@@ -4,7 +4,7 @@
 
 Back up your settings with WoW closed. Make sure that only one edition is enabled.
 
-Copy [the addon folder](https://github.com/LML-Studio/TalonQuill/tree/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill) from the checkout or extract **Talonquill-3.0.1.zip** from [Releases](https://github.com/LML-Studio/TalonQuill/releases) when available. Install into `_forever_/Interface/AddOns/`. Check that the manifest is at `AddOns/Talonquill/Talonquill.toc`. With a source checkout, copy only the **Talonquill** subfolder. Restart WoW once if the newly installed folder is missing from the addon list.
+Copy [the addon folder](https://github.com/LML-Studio/TalonQuill/tree/7c8f58250d3697431e11717cd5cfc116a8af00a3/Talonquill) from the checkout or extract **Talonquill-3.0.1.zip** from [Releases](https://github.com/LML-Studio/TalonQuill/releases) when available. Install into `_forever_/Interface/AddOns/`. Check that the manifest is at `AddOns/Talonquill/Talonquill.toc`. With a source checkout, copy only the **Talonquill** subfolder. Restart WoW once if the newly installed folder is missing from the addon list.
 
 The release ZIP does not move or import another addon's data. Its character save is `TalonquillDB`.
 

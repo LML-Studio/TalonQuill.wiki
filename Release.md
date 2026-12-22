@@ -1,6 +1,6 @@
 # Release verification
 
-[Project home](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/README.md) · [Tests](https://github.com/LML-Studio/TalonQuill/wiki/Engineering) · [In-game acceptance](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance)
+[Project home](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/README.md) · [Tests](https://github.com/LML-Studio/TalonQuill/wiki/Engineering) · [In-game acceptance](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance)
 
 ## 3.0.1 preview
 
@@ -12,9 +12,9 @@
 | Target | World of Warcraft Forever 1.60.1 · Interface 16001 · camelot |
 | Install path | `_forever_/Interface/AddOns/Talonquill/Talonquill.toc` |
 | Contents | 10 Lua files, one manifest, one binding XML, one README, 12 textures, two sounds, three fonts and two license notices |
-| Evidence | [Per-file hashes](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/docs/Contents.sha256) · [Known issues](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) · [Release notes](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/CHANGELOG.md) |
+| Evidence | [Per-file hashes](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/Contents.sha256) · [Known issues](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) · [Release notes](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/CHANGELOG.md) |
 
-The [source folder](https://github.com/LML-Studio/TalonQuill/tree/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill) works independently of the ZIP. The GitHub source archives include documentation and tooling. Use the named installable asset for the addon manager or manual installation. It contains just the addon folder. A manual extraction must yield exactly one top-level Talonquill directory containing Talonquill.toc.
+The [source folder](https://github.com/LML-Studio/TalonQuill/tree/7c8f58250d3697431e11717cd5cfc116a8af00a3/Talonquill) works independently of the ZIP. The GitHub source archives include documentation and tooling. Use the named installable asset for the addon manager or manual installation. It contains just the addon folder. A manual extraction must yield exactly one top-level Talonquill directory containing Talonquill.toc.
 
 ## Check a download
 
@@ -32,7 +32,7 @@ The verifier checks each payload byte against the checkout, the committed invent
 python -B tools/verify.py --build
 ```
 
-This writes a new archive under `dist/` with fixed entry times. Local builds can have different ZIP metadata and hashes from the recorded download. The verifier compares every uncompressed file to the checkout. After a deliberate version change, review the files and use `python -B tools/verify.py --inventory` to refresh the per-file hashes before packaging. The build uses exclusive creation. If a local ZIP already exists, move it to a backup location before repeating the build. For a new release, record the final asset digest in the `RELEASE` mapping in [the verifier](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/tools/verify.py), keep existing version entries and verify the exact download with `--zip`. Update the release evidence and run the [test matrix](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) for the new candidate.
+This writes a new archive under `dist/` with fixed entry times. Local builds can have different ZIP metadata and hashes from the recorded download. The verifier compares every uncompressed file to the checkout. After a deliberate version change, review the files and use `python -B tools/verify.py --inventory` to refresh the per-file hashes before packaging. The build uses exclusive creation. If a local ZIP already exists, move it to a backup location before repeating the build. For a new release, record the final asset digest in the `RELEASE` mapping in [the verifier](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/tools/verify.py), keep existing version entries and verify the exact download with `--zip`. Update the release evidence and run the [test matrix](https://github.com/LML-Studio/TalonQuill/wiki/Acceptance) for the new candidate.
 
 ## Upgrade and recovery
 

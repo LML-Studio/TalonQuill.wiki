@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Hunting
 
-[![Simulated watch with numbered enemies](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/01-Watch-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/01-Watch-Simulation.png)
+[![Simulated watch with numbered enemies](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/01-Watch-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/01-Watch-Simulation.png)
 
 A seal represents one name. A number identifies one observed creature. Match the number on the watch to the badge on an accessible nameplate.
 
@@ -20,6 +20,8 @@ Use `/talonquill test` for a delayed sound check. Background playback depends on
 
 | Label | What to do |
 | --- | --- |
+| Empty | Add an exact enemy name in the preset editor. |
+| Locked | Outside combat, check group marking permissions and target eligibility. WoW may also be unable to report which icons are free. |
 | Wait | Allow time for a pending marker request. |
 | Retry | Check your group role and whether WoW confirmed the last mark. |
 | Full | All eight known markers are occupied. Follow the personal number. |

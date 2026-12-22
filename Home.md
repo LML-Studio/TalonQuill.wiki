@@ -1,4 +1,4 @@
-![TalonQuill. Find your target. Know your haul.](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/TalonQuill.png)
+![TalonQuill. Find your target. Know your haul.](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/TalonQuill.png)
 
 ## TalonQuill field guide
 
@@ -14,7 +14,7 @@
 | Look up a binding or slash command | [Command reference](https://github.com/LML-Studio/TalonQuill/wiki/Commands) |
 | Resolve a missing item, target or price | [Troubleshooting](https://github.com/LML-Studio/TalonQuill/wiki/Troubleshooting) |
 
-[![Offline simulation of the loot report](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/guide-5.png)](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report)
+[![Offline simulation of the loot report](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/guide-5.png)](https://github.com/LML-Studio/TalonQuill/wiki/Loot-report)
 
 The diagrams show simulated UI, sample data and illustrative keybindings. Check [known issues](https://github.com/LML-Studio/TalonQuill/wiki/Known-issues) before testing. Live Forever validation remains pending.
 

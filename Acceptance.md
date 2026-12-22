@@ -1,4 +1,4 @@
-[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/README.md) / Release checks · [Product brief](https://github.com/LML-Studio/TalonQuill/wiki/Product) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
+[TalonQuill](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/README.md) / Release checks · [Product brief](https://github.com/LML-Studio/TalonQuill/wiki/Product) · [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home)
 
 # What would prove this build works?
 
@@ -12,7 +12,7 @@
 
 ## Set up a reproducible run
 
-Use a test character and back up existing character data before changing editions. Install only the [Talonquill folder](https://github.com/LML-Studio/TalonQuill/tree/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill), with [the manifest](https://github.com/LML-Studio/TalonQuill/blob/cedf788b92e18624e4f824cb585751a474ccf833/Talonquill/Talonquill.toc) one level inside it. Start without Auctionator, then repeat the price checks with a known local quote. Use the client’s own enemy names. Record the exact build and addon revision for **each** run.
+Use a test character and back up existing character data before changing editions. Install only the [Talonquill folder](https://github.com/LML-Studio/TalonQuill/tree/7c8f58250d3697431e11717cd5cfc116a8af00a3/Talonquill), with [the manifest](https://github.com/LML-Studio/TalonQuill/blob/7c8f58250d3697431e11717cd5cfc116a8af00a3/Talonquill/Talonquill.toc) one level inside it. Start without Auctionator, then repeat the price checks with a known local quote. Use the client’s own enemy names. Record the exact build and addon revision for **each** run.
 
 For a short solo check, start with **W1 → W2 → L1 → L4**. This covers setup, targeting, a personal receipt and persistence. A solo pass leaves the raid, mixed-loot, sound and presentation cases open.
 

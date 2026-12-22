@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Presets
 
-[![Simulated preset editor and library shown side by side](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/04-Presets-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/04-Presets-Simulation.png)
+[![Simulated preset editor and library shown side by side](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/04-Presets-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/04-Presets-Simulation.png)
 
 A preset is a named list with up to five slots. When you switch routes, the keys stay on their slots. Your saved lists belong to the current character.
 

@@ -2,7 +2,7 @@
 
 [Field guide](https://github.com/LML-Studio/TalonQuill/wiki/Home) / Views
 
-[![Comparison of the simulated Seals and Minimal views](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/02-Compact-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/cedf788b92e18624e4f824cb585751a474ccf833/docs/images/02-Compact-Simulation.png)
+[![Comparison of the simulated Seals and Minimal views](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/02-Compact-Simulation.png)](https://raw.githubusercontent.com/LML-Studio/TalonQuill/7c8f58250d3697431e11717cd5cfc116a8af00a3/docs/images/02-Compact-Simulation.png)
 
 | View | Choose it when | Shortcut |
 | --- | --- | --- |
